@@ -1,0 +1,18 @@
+@"
+# Stato dinamico di Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/*conflict*.json
+*conflict*.md
+
+# Dati e codice dei plugin (mantieni community-plugins.json)
+.obsidian/plugins/
+
+# File virtuali di Google Drive e OS
+*.gdoc
+*.gsheet
+*.gslides
+.DS_Store
+Thumbs.db
+"@ | Set-Content -Encoding UTF8 .gitignore
