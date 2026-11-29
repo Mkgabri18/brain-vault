@@ -74,3 +74,9 @@ El *Piplife.lock* contiene la description de lo modules incluida la versions de 
 ```bash
 pipenv install --ignore-pipfile
 ```
+
+## Note Correlate
+
+- [[Uso UV]] — Alternativa moderna e veloce a Pipenv
+- [[Crear environment]] — Creazione base di virtualenv con venv
+- [[Django start]] — Inizializzazione di un progetto Django

@@ -51,3 +51,7 @@ sudo virsh net-start default
 ```bash
 sudo virsh net-autostart default
 ```
+
+## Note Correlate
+
+- [[Terminal/Qemu/Installation|QEMU Installation]] — Pacchetti richiesti per QEMU/KVM su Manjaro

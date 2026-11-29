@@ -10,7 +10,7 @@ updated: 2026-11-29
 
 # Tabella di marcia ed esecuzione (AI Execution Plan)
 
-* Riferimenti: `01-CORE-SPEC.md` (2.0.0-draft.8), `02-ARCHITECTURE-DESIGN.md` (0.5.0-draft.1), `03-FUTURE-NOTES.md`
+* Riferimenti: `[[01-CORE-SPEC|01-CORE-SPEC.md]]` (2.0.0-draft.8), `[[02-ARCHITECTURE-DESIGN|02-ARCHITECTURE-DESIGN.md]]` (0.5.0-draft.1), `[[03-FUTURE-NOTES|03-FUTURE-NOTES.md]]`
 * Runtime: Node.js LTS (engines >= 24), TypeScript strict, Express 5, npm. **Nessuna dipendenza React.**
 * Convenzione test: ogni test riporta nel titolo l'ID (es. `[CORE-AT-66]`). `scripts/trace.mjs`
   fallisce se un ID della matrice §27 non ha test **o** se la spec contiene sezioni `[DA REINTEGRARE]`.

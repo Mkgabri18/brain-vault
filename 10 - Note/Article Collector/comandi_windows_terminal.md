@@ -16,7 +16,7 @@ Questo documento riassume la guida pubblicata su DEV Community da *Tech Webster*
 
 ## 1. Introduzione: Cos'è il Terminale e CMD vs PowerShell
 
-Un **terminale** è un'interfaccia testuale che permette di controllare il computer digitando comandi invece di usare il mouse e le finestre grafiche. **Windows Terminal** è l'applicazione moderna che consente di aprire diverse shell in un'unica finestra, tra cui:
+Un **terminale** è un'interfaccia testuale che permette di controllare il computer digitando comandi invece di usare il mouse e le finestre grafiche. **[[Windows/windows 11/Terminal|Windows Terminal]]** è l'applicazione moderna che consente di aprire diverse shell in un'unica finestra, tra cui:
 * **Command Prompt (CMD):** Lo strumento storico di Windows, più semplice e datato.
 * **PowerShell:** Più moderno e potente, supporta funzionalità avanzate di scripting e molti *alias* (abbreviazioni) compatibili con sistemi Linux/macOS (es. `ls`, `cat`, `rm`).
 

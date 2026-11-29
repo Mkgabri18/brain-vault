@@ -12,7 +12,7 @@ updated: 2026-11-29
 
 - Stato: non normativo
 - Data: 2026-10-13
-- Collegato a: `01-CORE-SPEC.md` (2.0.0-draft.8), `02-ARCHITECTURE-DESIGN.md` (0.5.0-draft.1), `tasks.md`
+- Collegato a: `[[01-CORE-SPEC|01-CORE-SPEC.md]]` (2.0.0-draft.8), `[[02-ARCHITECTURE-DESIGN|02-ARCHITECTURE-DESIGN.md]]` (0.5.0-draft.1), `[[tasks|tasks.md]]`
 
 Le affermazioni marcate **[da verificare]** non sono confermate da prove.
 

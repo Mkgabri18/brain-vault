@@ -22,3 +22,8 @@ Creare un framework Node.js minimale, iper-veloce e type-safe ottimizzato nativa
 ## 3. Vincoli Tecnici
 - **Runtime:** Node.js (versione >= 20.x). No dipendenze pesanti.
 - **Pattern:** Architettura a Middleware basata sugli standard HTTP nativi (o sopra un engine minimale come Vanilla Node `http` o `Fastify`).
+
+## Note Correlate
+
+- [[01-CORE-SPEC]] — Specifica normativa evoluta di `@htmx-server/core`
+- [[Dependencies map]] — Mappa delle dipendenze tra i package del framework

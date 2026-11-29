@@ -16,3 +16,8 @@ File manager da terminale
 brew install ranger
 ```
 
+## Note Correlate
+
+- [[Terminal/Ranger/Cheatsheet|Ranger Cheatsheet]] — Riferimento rapido comandi Ranger
+- [[TUI]] — Panoramica sulle Text User Interface
+

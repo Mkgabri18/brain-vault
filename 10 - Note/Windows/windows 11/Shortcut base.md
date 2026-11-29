@@ -44,3 +44,9 @@ Le scorciatoie da tastiera consentono di aumentare notevolmente la produttività
 | Ctrl + V           | Incolla                    | Clipboard                               |
 | Ctrl + Z           | Annulla                    | Undo                                    |
 | Ctrl + Y           | Ripristina                 | Redo                                    |
+
+## Note Correlate
+
+- [[Virtual Desktop]] — Scorciatoie per gestione desktop virtuali
+- [[Windows/windows 11/Terminal|Windows Terminal]] — Scorciatoie per schede e pannelli del terminale
+- [[Comandi utili]] — Comandi di amministrazione da Finestra Esegui

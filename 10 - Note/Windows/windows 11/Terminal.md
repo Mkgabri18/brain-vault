@@ -53,3 +53,9 @@ Zoom
 
 | Alt + Shift + D    |    |
 
+## Note Correlate
+
+- [[comandi_windows_terminal]] — Comandi base CMD e PowerShell
+- [[Shortcut base]] — Scorciatoie da tastiera essenziali Windows 11
+- [[Comandi utili]] — Comandi rapidi di sistema (`Win + R`)
+

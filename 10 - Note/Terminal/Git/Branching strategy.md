@@ -91,3 +91,8 @@ Questo documento descrive la strategia di branching Git che il nostro team segui
 * **Non fare rebase su branch condivisi** (`main` o `devtest-vX.Y.*`) a meno che non si sia assolutamente certi delle implicazioni e ci sia un accordo con il team. Il rebase riscrive la storia e può causare problemi agli altri sviluppatori.
 
 Questa documentazione dovrebbe fornire una guida chiara e strutturata per la gestione della nostra strategia di branching Git, coprendo sia il flusso di rilascio normale che la gestione degli hotfix. Assicuriamoci che tutti i membri del team comprendano e seguano queste linee guida per un flusso di lavoro efficiente.
+
+## Note Correlate
+
+- [[Base & Cheatsheet]] — Comandi fondamentali e cheatsheet Git
+- [[Migrar Repo]] — Cambio del repository remoto origin

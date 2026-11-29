@@ -15,3 +15,8 @@ Applicazione consumatrice, esterna alla repository
     └── @htmx-server/renderer-pug ─────→ core + Pug
 
 core non dipende dagli altri package.
+
+## Note Correlate
+
+- [[Proposal layout]] — Struttura directory proposta per i package
+- [[02-ARCHITECTURE-DESIGN]] — Architettura e confini dei moduli core

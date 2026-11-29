@@ -14,8 +14,8 @@ updated: 2026-11-29
 * Stato: Accepted (allineato a 01-CORE-SPEC 2.0.0-draft.8)
 * Data: 2026-10-13
 * Package: `@htmx-server/core`
-* Documento normativo: `01-CORE-SPEC.md` (2.0.0-draft.8)
-* Piano: `tasks.md` · Note: `03-FUTURE-NOTES.md`
+* Documento normativo: `[[01-CORE-SPEC|01-CORE-SPEC.md]]` (2.0.0-draft.8)
+* Piano: `[[tasks|tasks.md]]` · Note: `[[03-FUTURE-NOTES|03-FUTURE-NOTES.md]]`
 
 Novità rispetto a 0.4.0-draft.2: React rimosso e sostituito da un runtime JSX server-only
 del core; RLS resa fail-closed con condizioni esplicite; cancellazione delle query specificata;

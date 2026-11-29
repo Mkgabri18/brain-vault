@@ -31,3 +31,7 @@ updated: 2026-11-29
 			########## 
 	4.2 Enable . 
 		   $systemctl enable xampp
+
+## Note Correlate
+
+- [[Lamp install]] — Configurazione manuale stack LAMP su Ubuntu/Debian

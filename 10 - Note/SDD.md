@@ -24,3 +24,9 @@ la unica fuente de verdad es el cofigo.
 la spec aconpaña el codigo siempre.
 fuente de verdad codigo + spec
 
+## Note Correlate
+
+- [[01-CORE-SPEC]] — Esempio pratico di specifica normativa Spec-Anchored
+- [[02-ARCHITECTURE-DESIGN]] — Documento di design collegato alla specifica
+- [[tasks]] — Piano di esecuzione derivato dalla specifica
+

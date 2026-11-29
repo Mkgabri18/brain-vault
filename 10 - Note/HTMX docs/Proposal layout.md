@@ -75,3 +75,8 @@ core-htmx-serve/
 ├── package.json
 ├── pnpm-workspace.yaml
 └── tsconfig.base.json
+
+## Note Correlate
+
+- [[Dependencies map]] — Grafo delle dipendenze tra i package
+- [[02-ARCHITECTURE-DESIGN]] — Albero dei file e decisioni architetturali

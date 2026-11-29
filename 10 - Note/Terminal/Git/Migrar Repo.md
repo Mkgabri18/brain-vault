@@ -26,3 +26,8 @@ Agregar nuevo repositorio
 ```bash
 git remote add origin http.......
 ```
+
+## Note Correlate
+
+- [[Base & Cheatsheet]] — Comandi base e gestione repository Git
+- [[Branching strategy]] — Strategia di branching del team

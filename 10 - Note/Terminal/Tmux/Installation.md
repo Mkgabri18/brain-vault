@@ -18,3 +18,8 @@ Update linux packages and install Tmux
 sudo apt update
 sudo apt install tmux
 ```
+
+## Note Correlate
+
+- [[Terminal/Tmux/Cheatsheet|Tmux Cheatsheet]] — Comandi per sessioni, finestre e pannelli
+- [[Tools]] — Elenco strumenti essenziali da terminale

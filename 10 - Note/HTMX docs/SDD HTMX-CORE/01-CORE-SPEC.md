@@ -22,7 +22,7 @@ updated: 2026-11-29
 * Persistenza: PostgreSQL tramite `pg`
 * Client browser: HTMX 2.0.8; Alpine.js CSP Build (ALPINE-01)
 * Client supportati: solo browser web
-* Documenti correlati: 02-ARCHITECTURE-DESIGN.md (non normativo); 03-FUTURE-NOTES.md (non normativo)
+* Documenti correlati: [[02-ARCHITECTURE-DESIGN|02-ARCHITECTURE-DESIGN.md]] (non normativo); [[03-FUTURE-NOTES|03-FUTURE-NOTES.md]] (non normativo)
 
 Novità di draft.8 (AMD-28…AMD-35, dettaglio in §33):
 deadline unificata a 15 s; tenant impostato con `set_config` parametrizzato; RLS fail-closed

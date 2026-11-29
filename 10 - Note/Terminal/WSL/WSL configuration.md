@@ -28,3 +28,9 @@ vmIdleTimeout=60000
 ```
 
 After saver must run `wsl --shutdown` to apply changes.
+
+## Note Correlate
+
+- [[WSL start]] — Installazione, comandi e diagnostica WSL
+- [[WSL-Incident-Analysis]] — Analisi incidente su configurazione WSL2
+- [[Start SSH service]] — Avvio servizio OpenSSH su WSL Ubuntu

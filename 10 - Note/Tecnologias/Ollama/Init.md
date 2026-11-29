@@ -125,3 +125,7 @@ ollama launch
 
 per aprire il menu dei interattivo dove selezionare la interazione.
 
+## Note Correlate
+
+- [[Agenti specializzati]] — Creazione di Modelfile e agenti specializzati Ollama
+

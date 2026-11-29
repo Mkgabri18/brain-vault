@@ -9,7 +9,7 @@ updated: 2026-11-29
 ---
 
 # Iniciar un proyecyo con Django
-Al momento en mejor iniciar un proyecto python con un antorno virtual asi que antes lee **Utilizando pipenv**
+Al momento en mejor iniciar un proyecto python con un antorno virtual asi que antes lee **[[Uso pipenv|Utilizando pipenv]]**
 
 Una vez seguido los pasos para el entorno virtual e instalados Django, necesito crear un proyecto con Django
 ```bash
@@ -21,3 +21,8 @@ se crearà una carpeta con el nombre del projecto y desde adentro ejecutar:
 python manage.py runserver
 ```
 asi arranca el projecto con django
+
+## Note Correlate
+
+- [[Uso UV]] — Toolchain moderno per progetti Python e Django
+- [[Crear environment]] — Creazione manuale di virtual environment con venv

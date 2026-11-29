@@ -23,3 +23,8 @@ Is an open-source command line terminal UI for Git
 ## Tutorial
 
 From creator of Lazygit [video tutorial](https://www.youtube.com/watch?v=CPLdltN7wgE)
+
+## Note Correlate
+
+- [[Terminal/Lazygit/Installation|Lazygit Installation]] — Installazione su Ubuntu e Arch Linux
+- [[Base & Cheatsheet]] — Riferimento comandi Git standard

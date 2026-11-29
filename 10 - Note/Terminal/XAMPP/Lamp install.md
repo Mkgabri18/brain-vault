@@ -10,7 +10,7 @@ updated: 2026-11-29
 
 # Install Lampp on Linux
 
-Per installare wordpress su linux utilizzo lo stack LAMP
+Per installare [[Wordpress|wordpress]] su linux utilizzo lo stack LAMP
 
 ### Installo il server cliente Apache
 Da terminale:
@@ -197,6 +197,11 @@ Cioè nel file **wp-config.php** devo inserire `define('FS_METHOD', redirect);`
 ### Start/Stop Apache
 `sudo service apache2 start` per avviare apache 
 `sudo service apache2 stop` per fermare apache
+
+## Note Correlate
+
+- [[XAMPP on manjaro]] — Installazione e gestione XAMPP su Manjaro
+- [[Wordpress]] — Guida rapida a WordPress Playground nel browser
 
 
 

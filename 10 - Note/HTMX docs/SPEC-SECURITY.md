@@ -64,3 +64,8 @@ updated: 2026-11-29
 ## Audit Logging (SPEC-SEC-008)
 - Log events: registration, email_verify, login_success, login_failed, account_lock, logout
 - Store: user_id, action, ip_address, user_agent, timestamp
+
+## Note Correlate
+
+- [[01-CORE-SPEC]] — Specifica normativa core con requisiti di sicurezza
+- [[HTMX-SERVER-TDAD-SPEC-v2]] — Invarianti di sicurezza fail-closed e threat model

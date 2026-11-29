@@ -83,3 +83,8 @@ obsidian
    ↓
 nota .md pronta
 ```
+
+## Note Correlate
+
+- [[Init]] — Installazione Ollama e gestione modelli locali
+- [[guida-mcp-antigravity-chrome]] — Integrazione agentica con Chrome DevTools MCP

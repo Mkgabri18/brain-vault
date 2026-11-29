@@ -36,3 +36,8 @@ sudo /etc/init.d/ssh start
 sudo service ssh status
 ```
 
+## Note Correlate
+
+- [[WSL start]] — Comandi di gestione delle distribuzioni WSL
+- [[WSL configuration]] — Configurazione rete e risorse WSL2
+

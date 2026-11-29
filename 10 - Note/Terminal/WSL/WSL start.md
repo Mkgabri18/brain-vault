@@ -83,3 +83,9 @@ wsl -e <binary> [args] ##Runs a Linux binary explicitly, ignoring the login shel
 #### More documentation
 
 [wsl docs](https://learn.microsoft.com/en-us/windows/wsl/)
+
+## Note Correlate
+
+- [[WSL configuration]] — Configurazione risorse e rete in `.wslconfig`
+- [[WSL-Incident-Analysis]] — Troubleshooting di rete e I/O in WSL2
+- [[Start SSH service]] — Configurazione server SSH su WSL Ubuntu

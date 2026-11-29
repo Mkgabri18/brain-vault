@@ -43,3 +43,10 @@ updated: 2026-11-29
 | 31  | `zoxide`          | Navigazione          | Navigazione intelligente tra directory frequenti                   | `z project`                                |        |
 | 32  | `eza`             | File system          | Alternativa moderna a `ls`                                         | `eza --tree -L 3`                          |        |
 | 33  | `fastfetch`       | Sistema              | Informazioni di sistema rapide e leggibili                         | `fastfetch`                                |        |
+
+## Note Correlate
+
+- [[TUI]] — Panoramica sulle Text User Interface moderne
+- [[Terminal/Lazygit/Installation|Lazygit Installation]] — Installazione del client Git TUI
+- [[Terminal/Tmux/Cheatsheet|Tmux Cheatsheet]] — Comandi e configurazione multiplexer tmux
+- [[TREE Directory]] — Visualizzazione ad albero del filesystem

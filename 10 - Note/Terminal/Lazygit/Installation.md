@@ -24,3 +24,9 @@ sudo install lazygit -D -t /usr/local/bin/
 ```bash
 sudo pacman -S lazygit
 ```
+
+## Note Correlate
+
+- [[Terminal/Lazygit/Documentation|Lazygit Documentation]] — Risorse ufficiali e tutorial video
+- [[Base & Cheatsheet]] — Comandi Git di base sottostanti
+- [[TUI]] — Panoramica sulle interfacce TUI in terminale

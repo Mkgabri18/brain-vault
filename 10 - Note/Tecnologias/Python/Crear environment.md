@@ -45,3 +45,9 @@ Un simple lint para python, como ESLint
 pip3 install flake8
 ```
 
+## Note Correlate
+
+- [[Uso pipenv]] — Gestione dipendenze Python con Pipenv
+- [[Uso UV]] — Gestione moderna di Python e dipendenze con uv
+- [[Django start]] — Avvio di un nuovo progetto Django
+

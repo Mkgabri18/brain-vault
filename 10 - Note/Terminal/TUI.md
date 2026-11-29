@@ -24,7 +24,7 @@ The clearest way to understand it is against the two things it sits between.
 
 ### The Best TUIs in 2026
 
-- lazygit — Git: A full Git interface in your terminal.
+- [[Terminal/Lazygit/Documentation|lazygit]] — Git: A full Git interface in your terminal.
 - btop — System Monitoring: A rebuild of the classic  `top`  process viewer, written in C++, with actual visual design.
 - k9s — Kubernetes: A live, navigable dashboard for Kubernetes clusters.
 - lazydocker — Containers: lazygit's sibling, for Docker.
@@ -34,3 +34,10 @@ The clearest way to understand it is against the two things it sits between.
 - ncdu — Disk Usage: An interactive disk usage analyzer.
 - Neovim or Helix — Editing: Modern terminal text editors.
 - below — The Interesting One:  A system monitor from Meta's infrastructure team, and the least known tool here.
+
+## Note Correlate
+
+- [[Tools]] — Tabella riepilogativa di strumenti CLI e TUI
+- [[Terminal/Tmux/Cheatsheet|Tmux Cheatsheet]] — Gestione sessioni e pannelli con tmux
+- [[Terminal/Ranger/Installation|Ranger]] — File manager da terminale
+- [[Terminal/CMUS/CMUS|CMUS]] — Riproduttore musicale TUI da terminale

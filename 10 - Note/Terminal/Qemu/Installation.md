@@ -16,3 +16,7 @@ updated: 2026-11-29
 ```bash
 sudo pacman -Syy qemu virt-manager virt-viewer dnsmasq vde2 bridge-utils openbsd-netcat ebtables iptables
 ```
+
+## Note Correlate
+
+- [[Status&Use]] — Abilitazione servizi libvirtd, permessi e rete NAT

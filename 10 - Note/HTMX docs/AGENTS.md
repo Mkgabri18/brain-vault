@@ -33,8 +33,8 @@ sessione. Preferire incrementi completi a implementazioni estese ma parziali.
 
 Prima di modificare codice:
 
-1. Individuare e leggere `01-CORE-SPEC.md`.
-2. Leggere `02-ARCHITECTURE-DESIGN.md`, se presente.
+1. Individuare e leggere `[[01-CORE-SPEC|01-CORE-SPEC.md]]`.
+2. Leggere `[[02-ARCHITECTURE-DESIGN|02-ARCHITECTURE-DESIGN.md]]`, se presente.
 3. Leggere manifest di compatibilità, configurazione del package,
    script, test e istruzioni locali pertinenti.
 4. Individuare l'implementazione esistente del componente interessato.
