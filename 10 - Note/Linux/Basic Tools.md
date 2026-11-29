@@ -1,3 +1,13 @@
+---
+title: "Linux — App per Sviluppo Web e Basic Tools"
+aliases: ["Linux Basic Tools", "Dev Setup Linux"]
+tags: ["devops", "git", "nodejs", "documentation"]
+area: "resources"
+status: "in-progress"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # App para desarrollo web
 
 ### min browser

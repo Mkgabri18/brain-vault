@@ -1,3 +1,13 @@
+---
+title: "TREE — Visualizzazione Struttura Directory"
+aliases: ["tree", "TREE Directory"]
+tags: ["devops", "productivity", "documentation"]
+area: "resources"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # TREE
 
 Terminal tool  para ver la ramificacion del file system

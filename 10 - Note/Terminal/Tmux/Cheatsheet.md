@@ -1,3 +1,13 @@
+---
+title: "Tmux — Cheatsheet e Configurazione"
+aliases: ["Tmux Cheatsheet", ".tmux.conf"]
+tags: ["devops", "productivity", "documentation", "external-resource"]
+area: "resources"
+status: "evergreen"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Usage Commands
 
 ## Sessions

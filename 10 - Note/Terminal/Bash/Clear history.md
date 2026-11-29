@@ -1,3 +1,12 @@
+---
+title: "Bash — Rimozione Selettiva della Cronologia"
+aliases: ["Bash Clear History", "sed bash_history"]
+tags: ["devops", "productivity", "documentation"]
+area: "resources"
+status: "evergreen"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
 ## 1. Modifica il file con `sed`
 

@@ -1,3 +1,13 @@
+---
+title: "HTMX Server v2.0 — Tabella di marcia ed esecuzione (AI Execution Plan)"
+aliases: ["HTMX Server Tasks", "AI Execution Plan"]
+tags: ["typescript", "nodejs", "testing", "database", "documentation"]
+area: "projects"
+status: "in-progress"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Tabella di marcia ed esecuzione (AI Execution Plan)
 
 * Riferimenti: `01-CORE-SPEC.md` (2.0.0-draft.8), `02-ARCHITECTURE-DESIGN.md` (0.5.0-draft.1), `03-FUTURE-NOTES.md`

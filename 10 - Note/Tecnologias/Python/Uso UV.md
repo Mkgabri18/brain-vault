@@ -1,3 +1,12 @@
+---
+title: "uv — Guida Pratica per Python e Django"
+aliases: ["Uso UV", "Python uv"]
+tags: ["backend", "devops", "productivity", "documentation"]
+area: "development"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
 # uv — Guida pratica per Python e Django
 

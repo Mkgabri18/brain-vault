@@ -1,3 +1,13 @@
+---
+title: "Installare LAMP (Apache, MySQL, PHP, WordPress) su Linux"
+aliases: ["LAMP Install", "Apache MySQL PHP Linux"]
+tags: ["backend", "database", "devops", "documentation"]
+area: "development"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Install Lampp on Linux
 
 Per installare wordpress su linux utilizzo lo stack LAMP

@@ -1,3 +1,13 @@
+---
+title: "Migrar Repositorio Git (Cambio de Origin)"
+aliases: ["Migrar Repo", "Git Remote Origin"]
+tags: ["git", "devops", "documentation"]
+area: "development"
+status: "evergreen"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 Controlar el origen del depositorio
 ```bash
 git remote

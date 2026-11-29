@@ -1,3 +1,13 @@
+---
+title: "Lazygit — Risorse e Documentazione"
+aliases: ["Lazygit Documentation"]
+tags: ["git", "documentation", "external-resource"]
+area: "resources"
+status: "draft"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Source
 
 Is an open-source command line terminal UI for Git

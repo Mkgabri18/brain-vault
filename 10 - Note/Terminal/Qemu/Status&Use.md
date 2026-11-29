@@ -1,3 +1,13 @@
+---
+title: "QEMU / KVM — Configurazione Servizi, Permessi e Rete"
+aliases: ["QEMU Status & Use", "libvirtd KVM"]
+tags: ["devops", "documentation"]
+area: "resources"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 ## Services
 ```bash
 sudo systemctl enable libvirtd.service

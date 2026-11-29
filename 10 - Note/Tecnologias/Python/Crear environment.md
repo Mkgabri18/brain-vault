@@ -1,3 +1,13 @@
+---
+title: "Crear Ambiente de Desarrollo en Python (venv)"
+aliases: ["Python venv", "Crear environment"]
+tags: ["backend", "devops", "documentation"]
+area: "development"
+status: "in-progress"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Como crean un ambiente de desarrollo
 
 Trabajo en la carpeta con un ambiente de desarrollo aislado

@@ -1,3 +1,13 @@
+---
+title: "Specifica Architetturale: HTMX-Core Framework"
+aliases: ["HTMX-Core Framework Spec"]
+tags: ["nodejs", "backend", "frontend", "documentation"]
+area: "architecture"
+status: "draft"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Specifica Architetturale: HTMX-Core Framework
 
 ## 1. Visione del Progetto

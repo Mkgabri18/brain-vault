@@ -1,3 +1,13 @@
+---
+title: "Istruzioni per gli agenti — HTMX Server v2"
+aliases: ["HTMX Server Agents", "AGENTS.md"]
+tags: ["ai-agents", "typescript", "backend", "testing", "documentation"]
+area: "projects"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Istruzioni per gli agenti — HTMX Server v2
 
 ## 1. Missione

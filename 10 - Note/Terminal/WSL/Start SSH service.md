@@ -1,3 +1,13 @@
+---
+title: "Avvio Servizio SSH su WSL (Ubuntu)"
+aliases: ["WSL Start SSH", "OpenSSH WSL"]
+tags: ["devops", "documentation"]
+area: "development"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 Per **WSL** con ditribuzione Ubuntu usare OpenSSH
 
 ```bash

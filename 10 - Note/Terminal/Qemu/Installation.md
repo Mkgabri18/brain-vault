@@ -1,3 +1,13 @@
+---
+title: "QEMU / KVM — Installazione su Manjaro"
+aliases: ["QEMU Installation", "KVM Manjaro"]
+tags: ["devops", "documentation"]
+area: "resources"
+status: "draft"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Qemu KVM
 
 ## On manjaro

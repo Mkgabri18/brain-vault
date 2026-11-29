@@ -1,3 +1,13 @@
+---
+title: "WSL — Installazione, Gestione e Comandi Principali"
+aliases: ["WSL Start", "WSL Cheatsheet"]
+tags: ["devops", "documentation", "external-resource"]
+area: "development"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 Open **PowerShell** or **Command Prompt (CMD)** as **Administrator**.
 
 ```bash

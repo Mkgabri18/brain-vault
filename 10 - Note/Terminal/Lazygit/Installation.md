@@ -1,3 +1,13 @@
+---
+title: "Lazygit — Installazione su Linux"
+aliases: ["Lazygit Installation"]
+tags: ["git", "devops", "documentation"]
+area: "resources"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Install on linux OS
 
 ## Ubuntu 

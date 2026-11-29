@@ -1,3 +1,13 @@
+---
+title: "@htmx-server/core — Documentazione Operativa TDAD"
+aliases: ["HTMX-SERVER-TDAD-SPEC-v2", "TDAD Spec v2"]
+tags: ["typescript", "nodejs", "testing", "ai-agents", "documentation"]
+area: "projects"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # `@htmx-server/core` — Documentazione Operativa TDAD (Test-Driven Agent Development)
 
 * **Versione Specifica:** 2.1.0 (Baseline Operativa Consolidata)

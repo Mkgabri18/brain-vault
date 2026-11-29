@@ -1,3 +1,12 @@
+---
+title: "Windows 11 — Virtual Desktop Shortcuts"
+aliases: ["Windows Virtual Desktop"]
+tags: ["productivity", "documentation"]
+area: "resources"
+status: "draft"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
 Cambio tra i vari desktop
 

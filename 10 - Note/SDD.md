@@ -1,3 +1,13 @@
+---
+title: "SDD (Spec-Driven Development)"
+aliases: ["Spec-Driven Development", "Spec-first", "Spec-anchored", "Spec-as-source"]
+tags: ["documentation", "product-strategy", "ai-engineering"]
+area: "architecture"
+status: "draft"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 Los 3 tipos de SDD ( Spec Driven Development)
 - Taxonomia estandar
 - Spec-first

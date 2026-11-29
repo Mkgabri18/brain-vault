@@ -1,3 +1,13 @@
+---
+title: "Guida e Configurazione API Mock Server con Bruno"
+aliases: ["Bruno Mock Server", "API Bruno"]
+tags: ["api", "testing", "git", "backend", "documentation"]
+area: "development"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 📌 Introduzione e Filosofia Architetturale
 
 **Bruno** è un client API open-source (Licenza MIT) alternativo a Postman, caratterizzato da un approccio **Git-First**.

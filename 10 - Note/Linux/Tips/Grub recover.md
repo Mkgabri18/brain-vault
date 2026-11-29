@@ -1,3 +1,12 @@
+---
+title: "GRUB Rescue & Recovery su Linux"
+aliases: ["Grub Recover", "GRUB Rescue"]
+tags: ["devops", "documentation"]
+area: "resources"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
 # Grub rescue
 Durante la instalacion de linux pueden pasar cosas que hagan borrar el grub, osea el menu de seleccion de los OS.

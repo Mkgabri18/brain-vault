@@ -1,3 +1,12 @@
+---
+title: "Inxi — Analisi Hardware e Sistema su Linux"
+aliases: ["Inxi Hardware Analysis", "Inxi"]
+tags: ["devops", "documentation", "external-resource"]
+area: "resources"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
 # Reconocimiento HW
 En Linux utilizo **inxi** para obtener todos los datos de mi sistema y del hardware

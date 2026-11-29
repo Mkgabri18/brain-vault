@@ -1,3 +1,13 @@
+---
+title: "Weather in Terminal (wttr.in)"
+aliases: ["wttr.in", "Weather CLI"]
+tags: ["productivity", "documentation"]
+area: "resources"
+status: "evergreen"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Weather in terminal
 Avere il meteo nel terminale
 

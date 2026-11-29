@@ -1,3 +1,13 @@
+---
+title: "Git — Base & Cheatsheet"
+aliases: ["Git Cheatsheet", "Git Base"]
+tags: ["git", "devops", "productivity", "documentation"]
+area: "development"
+status: "evergreen"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Installare GIT
 
 ~~~bash

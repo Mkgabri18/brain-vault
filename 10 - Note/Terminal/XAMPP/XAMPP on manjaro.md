@@ -1,4 +1,12 @@
- 
+---
+title: "XAMPP su Manjaro (Installazione e Systemd)"
+aliases: ["XAMPP Manjaro", "LAMPP Manjaro"]
+tags: ["backend", "database", "devops", "documentation"]
+area: "development"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
  1. Install xampp sudo su $sudo chmod +x xampp- $./xampp- 
  2. Install net-tools $sudo pacman -S net-tools 

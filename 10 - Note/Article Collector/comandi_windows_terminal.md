@@ -1,3 +1,13 @@
+---
+title: "Cheat Sheet: Comandi Base del Terminale di Windows"
+aliases: ["Comandi Windows Terminal", "CMD PowerShell Cheatsheet"]
+tags: ["productivity", "documentation", "external-resource"]
+area: "resources"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Cheat Sheet: Comandi Base del Terminale di Windows per Principianti
 
 Questo documento riassume la guida pubblicata su DEV Community da *Tech Webster*, pensata per aiutare chi si avvicina allo sviluppo web, alla programmazione o all'uso avanzato del PC a padroneggiare la riga di comando su Windows.

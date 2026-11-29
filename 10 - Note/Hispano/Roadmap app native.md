@@ -1,3 +1,13 @@
+---
+title: "Roadmap App Native (Drupal Headless + React Native)"
+aliases: ["Roadmap App Native", "Drupal JSON:API React Native"]
+tags: ["frontend", "backend", "react", "api", "documentation"]
+area: "projects"
+status: "in-progress"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 - **Fase 1: Configurazione Backend (Drupal):** Modellazione dei dati (Content Types), attivazione dei moduli JSON:API/REST e sicurezza (CORS).
 - **Fase 2: Sviluppo Frontend (React Native):** Configurazione dell'architettura dell'app, creazione dei componenti dell'interfaccia utente (UI) e gestione dello stato.
 - **Fase 3: Integrazione e Autenticazione:** Connessione alle API, gestione del login (OAuth2/JWT) e caching dei dati per l'utilizzo offline.

@@ -1,3 +1,13 @@
+---
+title: "Windows 11 — Shortcut Base"
+aliases: ["Windows 11 Shortcuts", "Scorciatoie Windows 11"]
+tags: ["productivity", "documentation"]
+area: "resources"
+status: "evergreen"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 ## Introduzione
 
 Le scorciatoie da tastiera consentono di aumentare notevolmente la produttività riducendo il numero di clic e il tempo necessario per eseguire operazioni comuni.

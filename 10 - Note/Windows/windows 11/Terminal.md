@@ -1,4 +1,12 @@
-
+---
+title: "Windows Terminal — Shortcut e Gestione Pannelli"
+aliases: ["Windows Terminal Shortcuts"]
+tags: ["productivity", "documentation"]
+area: "resources"
+status: "in-progress"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
 Windows tabs
 

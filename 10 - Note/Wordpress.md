@@ -1,3 +1,13 @@
+---
+title: "Guida Pratica: Installazione e Uso di WordPress nel Browser"
+aliases: ["WordPress Playground", "WordPress Portfolio"]
+tags: ["frontend", "database", "documentation", "external-resource"]
+area: "development"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Guida Pratica: Installazione e Uso di WordPress nel Browser
 
   

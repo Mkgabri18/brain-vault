@@ -1,3 +1,13 @@
+---
+title: "Project Development Tools & Architecture Notes"
+aliases: ["Collector Process", "Node.js Project Architecture"]
+tags: ["nodejs", "typescript", "backend", "devops", "documentation"]
+area: "architecture"
+status: "draft"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Project Development Tools & Architecture Notes
 
 ## Tags

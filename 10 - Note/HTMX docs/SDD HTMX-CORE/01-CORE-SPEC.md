@@ -1,3 +1,13 @@
+---
+title: "HTMX Server v2.0 — Core API Specification"
+aliases: ["01-CORE-SPEC", "HTMX Server Core Spec"]
+tags: ["typescript", "nodejs", "backend", "database", "documentation"]
+area: "architecture"
+status: "in-progress"
+created: 2026-10-02
+updated: 2026-11-29
+---
+
 # HTMX Server v2.0 — Core API Specification
 
 * Versione documento: 2.0.0-draft.8

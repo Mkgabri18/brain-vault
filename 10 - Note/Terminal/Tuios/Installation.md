@@ -1,3 +1,13 @@
+---
+title: "Tuios — Installation Scripts (Superfile)"
+aliases: ["Tuios Installation", "Superfile Installation"]
+tags: ["productivity", "devops", "documentation", "external-resource"]
+area: "resources"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 ## Installation Scripts
 
 Copy and paste the following one-line command into your machine’s terminal.
@@ -25,7 +35,7 @@ SPF_INSTALL_VERSION=1.2.1 bash -c "$(curl -sLo- https://superfile.dev/install.sh
 
 With `powershell`:
 
-```bash
+```powershell
 powershell -ExecutionPolicy Bypass -Command "Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://superfile.dev/install.ps1'))"
 ```
 
@@ -33,7 +43,7 @@ powershell -ExecutionPolicy Bypass -Command "Invoke-Expression ((New-Object Syst
 
 Use `SPF_INSTALL_VERSION` to specify a version :
 
-```bash
+```powershell
 powershell -ExecutionPolicy Bypass -Command "$env:SPF_INSTALL_VERSION=1.2.1; Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://superfile.dev/install.ps1'))"
 ```
 

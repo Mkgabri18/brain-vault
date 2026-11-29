@@ -1,4 +1,12 @@
-
+---
+title: "Iniciar un Proyecto con Django"
+aliases: ["Django Start", "Django Init"]
+tags: ["backend", "devops", "documentation"]
+area: "development"
+status: "draft"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
 # Iniciar un proyecyo con Django
 Al momento en mejor iniciar un proyecto python con un antorno virtual asi que antes lee **Utilizando pipenv**

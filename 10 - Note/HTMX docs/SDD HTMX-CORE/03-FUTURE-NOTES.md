@@ -1,3 +1,13 @@
+---
+title: "HTMX Server v2.0 — Note future, dubbi e TODO"
+aliases: ["03-FUTURE-NOTES", "HTMX Server Backlog"]
+tags: ["typescript", "nodejs", "backend", "devops", "documentation"]
+area: "projects"
+status: "in-progress"
+created: 2026-10-13
+updated: 2026-11-29
+---
+
 # HTMX Server v2.0 — Note future, dubbi e TODO
 
 - Stato: non normativo

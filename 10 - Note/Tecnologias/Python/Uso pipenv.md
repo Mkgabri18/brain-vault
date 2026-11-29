@@ -1,3 +1,13 @@
+---
+title: "Comenzar a Utilizar Pipenv"
+aliases: ["Uso pipenv", "Python Pipenv"]
+tags: ["backend", "devops", "documentation"]
+area: "development"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Comenzar a utilizar pipenv
 En un proyecto *python* puedo tener un entorno para **desarrollo** y uno para **produccion** .
 Si quiero inicilizar este tipo de entornos tengo que asegurarme de tener instalado pip y pipenv:

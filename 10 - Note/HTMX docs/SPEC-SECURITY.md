@@ -1,3 +1,12 @@
+---
+title: "HTMX Server — Security Specification"
+aliases: ["SPEC-SECURITY", "HTMX Security Spec"]
+tags: ["backend", "nodejs", "database", "api", "documentation"]
+area: "architecture"
+status: "in-progress"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
 ## Authentication Flow (SPEC-SEC-001)
 ### Registration

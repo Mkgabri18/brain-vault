@@ -1,3 +1,13 @@
+---
+title: "Strumenti CLI e TUI Essenziali per Terminale"
+aliases: ["Terminal Tools", "CLI Tools"]
+tags: ["devops", "productivity", "git", "documentation"]
+area: "resources"
+status: "evergreen"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 | #   | Strumento         | Categoria            | Descrizione                                                        | Esempio                                    |        |
 | --- | ----------------- | -------------------- | ------------------------------------------------------------------ | ------------------------------------------ | ------ |
 | 1   | `rg` (ripgrep)    | Ricerca testo        | Versione veloce e moderna di `grep` per cercare testo nei progetti | `rg -w off`                                |        |

@@ -1,3 +1,13 @@
+---
+title: "Analisi di un incidente WSL: rallentamenti, picchi di I/O e perdita delle connessioni Remote"
+aliases: ["WSL Incident Analysis", "WSL2 DNS Networking Issue"]
+tags: ["devops", "nodejs", "react", "documentation"]
+area: "development"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Analisi di un incidente WSL: rallentamenti, picchi di I/O e perdita delle connessioni Remote
 
 ## Sintesi

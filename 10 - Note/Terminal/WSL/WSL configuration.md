@@ -1,3 +1,13 @@
+---
+title: "Configurazione WSL (.wslconfig)"
+aliases: ["WSL Configuration", ".wslconfig"]
+tags: ["devops", "documentation"]
+area: "development"
+status: "evergreen"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 ## Set .wslconfig
 
 In `C:user\user\<user_name>` , if not exist , create it file `.wslconfig`

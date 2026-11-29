@@ -1,3 +1,13 @@
+---
+title: "Guida al Collegamento tra Antigravity MCP e Chrome DevTools"
+aliases: ["Antigravity MCP Chrome", "Chrome DevTools MCP"]
+tags: ["mcp", "ai-agents", "frontend", "testing", "documentation"]
+area: "ai-engineering"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Guida al Collegamento tra Antigravity MCP e Chrome DevTools
 
 Questa guida descrive i passaggi dettagliati per configurare e integrare il server **Model Context Protocol (MCP)** di **Chrome DevTools** con l'ecosistema **Google Antigravity 2.0** all'interno di VS Code, abilitando funzionalità avanzate di debugging e testing agentico.

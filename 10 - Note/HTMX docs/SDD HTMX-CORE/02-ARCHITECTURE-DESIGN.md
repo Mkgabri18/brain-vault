@@ -1,3 +1,13 @@
+---
+title: "HTMX Server v2.0 — Architecture Design"
+aliases: ["02-ARCHITECTURE-DESIGN", "HTMX Server Architecture"]
+tags: ["typescript", "nodejs", "backend", "database", "documentation"]
+area: "architecture"
+status: "in-progress"
+created: 2026-10-13
+updated: 2026-11-29
+---
+
 # HTMX Server v2.0 — Architecture Design
 
 * Versione documento: 0.5.0-draft.1

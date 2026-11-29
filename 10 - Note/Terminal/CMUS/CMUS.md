@@ -1,3 +1,13 @@
+---
+title: "CMUS Player — Guida e Comandi"
+aliases: ["CMUS", "cmus player"]
+tags: ["productivity", "documentation", "external-resource"]
+area: "resources"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # CMUS Player
 
 Cmus es un reproductor musical para terminal. [cmus wiki](https://cmus.github.io/)

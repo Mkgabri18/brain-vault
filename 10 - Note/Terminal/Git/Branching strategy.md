@@ -1,3 +1,12 @@
+---
+title: "Documentazione della Strategia di Branching Git del Team"
+aliases: ["Git Branching Strategy"]
+tags: ["git", "devops", "documentation"]
+area: "development"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
 # Documentazione della Strategia di Branching Git del Team
 

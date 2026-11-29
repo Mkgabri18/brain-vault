@@ -1,3 +1,13 @@
+---
+title: "What Is a TUI (Text User Interface)"
+aliases: ["TUI", "Text User Interface"]
+tags: ["productivity", "devops", "documentation"]
+area: "resources"
+status: "evergreen"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # What Is a TUI
 
 **TUI**  stands for Text User Interface. It's an application that runs inside your terminal but behaves like a real program — panels, menus, live-updating graphs, mouse support, colors — all drawn with text characters.

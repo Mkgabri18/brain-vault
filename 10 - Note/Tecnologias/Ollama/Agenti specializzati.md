@@ -1,3 +1,13 @@
+---
+title: "Orchestratore e Agenti Specializzati con Ollama"
+aliases: ["Agenti Specializzati Ollama", "Modelfile Ollama"]
+tags: ["local-ai", "ai-agents", "llm", "obsidian", "pkm"]
+area: "ai-engineering"
+status: "in-progress"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Orchestratore
 
 Non è necessario far partire un processo diverso per ciascun sotto-agente

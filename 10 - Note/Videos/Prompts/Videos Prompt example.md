@@ -1,3 +1,12 @@
+---
+title: "Example Prompt for Scrolltelling (Video)"
+aliases: ["Videos Prompt Example", "Google Flow Video Prompt"]
+tags: ["prompt-engineering", "ai-engineering", "documentation"]
+area: "ai-engineering"
+status: "draft"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
 # Example Prompt for scrolltelling
 

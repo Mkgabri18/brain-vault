@@ -1,3 +1,13 @@
+---
+title: "Senior Frontend Interview Questions"
+aliases: ["Senior Questions", "Frontend Interview Prep"]
+tags: ["frontend", "react", "typescript", "documentation", "external-resource"]
+area: "resources"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 _JavaScript, React, performance, architecture, and system design — explained with practical examples and lessons from production engineering._
 
 Senior frontend interviews are not always what people expect.

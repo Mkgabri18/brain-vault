@@ -1,4 +1,12 @@
-
+---
+title: "Windows 11 — Comandi Utili (Win + R)"
+aliases: ["Windows 11 Comandi Utili"]
+tags: ["productivity", "documentation"]
+area: "resources"
+status: "evergreen"
+created: 2026-11-29
+updated: 2026-11-29
+---
 
 | Comando | Descrizione |
 |----------|-------------|

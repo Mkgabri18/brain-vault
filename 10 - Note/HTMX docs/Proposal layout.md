@@ -1,3 +1,13 @@
+---
+title: "HTMX Server — Proposal Layout"
+aliases: ["HTMX Proposal Layout", "core-htmx-serve layout"]
+tags: ["nodejs", "typescript", "backend", "testing", "documentation"]
+area: "architecture"
+status: "draft"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 core-htmx-serve/
 ├── packages/
 │   ├── core/

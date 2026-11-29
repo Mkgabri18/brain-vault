@@ -1,3 +1,13 @@
+---
+title: "Ollama — Installazione e Comandi Base"
+aliases: ["Ollama Init", "Ollama CLI"]
+tags: ["local-ai", "llm", "ai-engineering", "documentation"]
+area: "ai-engineering"
+status: "consolidated"
+created: 2026-11-29
+updated: 2026-11-29
+---
+
 # Installazione
 
 ## **Tramite script ufficiale.** 
